@@ -1,0 +1,22 @@
+<!-- @dsCard group="Brand" viewport="700x180" name="Contract status language" subtitle="State → tone → label mapping (Emisor / Receptor flows)" -->
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+body{margin:0;padding:22px;background:#fff;font-family:var(--font-sans);color:var(--text-primary)}
+.grid{display:flex;flex-wrap:wrap;gap:10px}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:var(--radius-pill);border:1px solid;font-size:.78rem;font-weight:500;box-shadow:0 1px 2px rgba(15,23,42,.03)}
+.d{width:6px;height:6px;border-radius:50%}
+.note{margin-top:16px;font-size:.72rem;color:var(--text-secondary);line-height:1.5}
+</style></head>
+<body>
+<div class="grid">
+  <span class="badge" style="background:rgba(217,119,6,.04);border-color:rgba(217,119,6,.1)"><span class="d" style="background:var(--color-warning)"></span>En trámite</span>
+  <span class="badge" style="background:rgba(37,99,235,.035);border-color:rgba(37,99,235,.09)"><span class="d" style="background:var(--color-primary)"></span>Con fondos</span>
+  <span class="badge" style="background:rgba(37,99,235,.035);border-color:rgba(37,99,235,.09)"><span class="d" style="background:var(--color-primary)"></span>En firma</span>
+  <span class="badge" style="background:rgba(37,99,235,.035);border-color:rgba(37,99,235,.09)"><span class="d" style="background:var(--color-primary)"></span>Esperando Receptor</span>
+  <span class="badge" style="background:rgba(5,150,105,.04);border-color:rgba(5,150,105,.1)"><span class="d" style="background:var(--color-success)"></span>Finalizado</span>
+  <span class="badge" style="background:rgba(220,38,38,.035);border-color:rgba(220,38,38,.09)"><span class="d" style="background:var(--color-error)"></span>Rechazado</span>
+  <span class="badge" style="background:var(--neutral-50);border-color:var(--neutral-200)"><span class="d" style="background:var(--neutral-400)"></span>Expirado</span>
+</div>
+<div class="note">One visual language everywhere: a soft tinted pill, a semantic dot, and a readable slate label. The dot carries the state; the surface stays neutral so lists scan calmly. Labels are Spanish, sentence case.</div>
+</body></html>

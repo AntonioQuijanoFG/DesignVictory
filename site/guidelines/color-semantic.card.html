@@ -1,0 +1,19 @@
+<!-- @dsCard group="Colors" viewport="700x170" name="Semantic — Success / Warning / Error / Info" subtitle="Each with main + soft wash · WCAG-AA safe" -->
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+body{margin:0;padding:20px;background:#fff;font-family:var(--font-sans)}
+.row{display:flex;gap:14px}
+.col{flex:1}
+.main{height:56px;border-radius:var(--radius-sm) var(--radius-sm) 0 0;display:flex;align-items:center;padding:0 12px;color:#fff;font-weight:700;font-size:.8125rem}
+.soft{height:30px;border-radius:0 0 var(--radius-sm) var(--radius-sm);display:flex;align-items:center;padding:0 12px;font-size:.6875rem;font-weight:600}
+.lbl{margin-top:8px;font-size:.7rem;font-family:var(--font-mono);color:var(--text-secondary)}
+</style></head>
+<body>
+<div class="row">
+  <div class="col"><div class="main" style="background:var(--color-success)">Success</div><div class="soft" style="background:var(--color-success-light);color:var(--color-success-dark)">soft / on-light</div><div class="lbl">#059669 · #D1FAE5</div></div>
+  <div class="col"><div class="main" style="background:var(--color-warning)">Warning</div><div class="soft" style="background:var(--color-warning-light);color:var(--color-warning-dark)">soft / on-light</div><div class="lbl">#D97706 · #FEF3C7</div></div>
+  <div class="col"><div class="main" style="background:var(--color-error)">Error</div><div class="soft" style="background:var(--color-error-light);color:var(--color-error-dark)">soft / on-light</div><div class="lbl">#DC2626 · #FEF2F2</div></div>
+  <div class="col"><div class="main" style="background:var(--color-info)">Info</div><div class="soft" style="background:var(--color-info-light);color:var(--color-info-dark)">soft / on-light</div><div class="lbl">#0284C7 · #E0F2FE</div></div>
+</div>
+</body></html>

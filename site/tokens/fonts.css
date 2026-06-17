@@ -1,0 +1,5 @@
+/* Victory Nexus — Webfonts
+ * Geist (sans) + Geist Mono — matches the production webapp (next/font Google).
+ * Geist is shipped via Google Fonts. If you need self-hosted binaries,
+ * drop the .woff2 files in assets/fonts/ and replace this import with @font-face. */
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&display=swap');

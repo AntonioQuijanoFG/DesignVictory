@@ -1,0 +1,21 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Primary — Victory Blue" subtitle="Brand blue with light & dark states" -->
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+body{margin:0;padding:20px;background:#fff;font-family:var(--font-sans)}
+.row{display:flex;gap:14px}
+.sw{flex:1;border-radius:var(--radius-md);overflow:hidden;border:1px solid var(--border-default)}
+.chip{height:72px;display:flex;align-items:flex-end;padding:8px 10px}
+.meta{padding:8px 10px;background:#fff}
+.name{font-size:.8125rem;font-weight:700;color:var(--text-primary)}
+.hex{font-size:.6875rem;font-family:var(--font-mono);color:var(--text-secondary);text-transform:uppercase}
+.on{font-size:.6875rem;font-weight:600;letter-spacing:.04em}
+</style></head>
+<body>
+<div class="row">
+  <div class="sw"><div class="chip" style="background:var(--color-primary-light)"><span class="on" style="color:var(--color-primary-dark)">AA</span></div><div class="meta"><div class="name">Primary Light</div><div class="hex">#DBEAFE</div></div></div>
+  <div class="sw"><div class="chip" style="background:var(--color-primary)"><span class="on" style="color:#fff">AA · #FFF</span></div><div class="meta"><div class="name">Primary</div><div class="hex">#2563EB</div></div></div>
+  <div class="sw"><div class="chip" style="background:var(--color-primary-dark)"><span class="on" style="color:#fff">AAA · #FFF</span></div><div class="meta"><div class="name">Primary Dark</div><div class="hex">#1E40AF</div></div></div>
+  <div class="sw"><div class="chip" style="background:var(--color-navy)"><span class="on" style="color:#fff">Navy</span></div><div class="meta"><div class="name">Navy / Secondary</div><div class="hex">#0F172A</div></div></div>
+</div>
+</body></html>

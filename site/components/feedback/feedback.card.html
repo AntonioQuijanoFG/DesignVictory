@@ -1,0 +1,44 @@
+<!-- @dsCard group="Components" viewport="700x240" name="Status & Alerts" subtitle="Contract status badges, tones, variants & inline alerts" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>body{margin:0;padding:24px;background:#fff;font-family:var(--font-sans)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:16px}.alerts{display:flex;flex-direction:column;gap:10px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+const { StatusBadge, Alert } = window.VictoryNexusDesignSystem_51806e;
+function Demo(){
+  return (
+    <div>
+      <div className="row">
+        <StatusBadge status="pending" />
+        <StatusBadge status="funded" />
+        <StatusBadge status="signing" />
+        <StatusBadge status="completed" />
+        <StatusBadge status="rejected" />
+        <StatusBadge status="expired" />
+      </div>
+      <div className="row">
+        <StatusBadge status="completed" variant="indicator" />
+        <StatusBadge status="pending_signature" variant="indicator" />
+        <StatusBadge status="signing" variant="mark" />
+        <StatusBadge status="completed" size="md" />
+      </div>
+      <div className="alerts">
+        <Alert kind="success">Email verificado correctamente. Ya puedes iniciar sesión.</Alert>
+        <Alert kind="error" title="No se pudo procesar el pago">Revisa los datos bancarios e inténtalo de nuevo.</Alert>
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script>
+</body>
+</html>

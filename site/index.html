@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victory Nexus — Sistema de Diseño</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:var(--surface-page);font-family:var(--font-sans);color:var(--text-primary)}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(160deg,#0A1128 0%,#0F1B3D 30%,#1E3A8A 70%,#2563EB 120%)}
+  .hero .grid{position:absolute;inset:0;opacity:.06;background-image:radial-gradient(circle,#fff 1.2px,transparent 1.5px);background-size:28px 28px}
+  .hero .inner{position:relative;padding:64px 0 56px}
+  .brandrow{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+  .logo{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(8px);display:grid;place-items:center}
+  .brandname{font-size:1.3rem;font-weight:800;letter-spacing:-.02em}
+  .hero h1{font-size:3.2rem;font-weight:900;letter-spacing:-.04em;line-height:1.05;margin:0 0 16px;max-width:760px}
+  .hero h1 .g{background:linear-gradient(90deg,#60A5FA,#A78BFA,#34D399);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .hero p{font-size:1.05rem;line-height:1.6;color:rgba(255,255,255,.6);max-width:600px;margin:0 0 28px}
+  .meta{display:flex;gap:10px;flex-wrap:wrap}
+  .pill{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:.72rem;font-weight:600;color:rgba(255,255,255,.7)}
+  .pill .dot{width:7px;height:7px;border-radius:50%;background:var(--accent-live)}
+
+  /* Nav */
+  .nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--divider)}
+  .nav .wrap{display:flex;gap:6px;height:56px;align-items:center}
+  .nav a{padding:8px 14px;border-radius:8px;font-size:.82rem;font-weight:600;color:var(--text-secondary);text-decoration:none}
+  .nav a:hover{background:var(--neutral-100);color:var(--text-primary)}
+
+  section{padding:56px 0 8px}
+  .sec-head{margin-bottom:24px}
+  .eyebrow{font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--color-primary);margin-bottom:8px}
+  .sec-head h2{font-size:1.6rem;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
+  .sec-head p{font-size:.9rem;color:var(--text-secondary);margin:0;max-width:560px}
+
+  /* Kit cards */
+  .kits{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .kit{display:block;text-decoration:none;border-radius:16px;overflow:hidden;border:1px solid var(--border-default);background:#fff;box-shadow:var(--shadow-1);transition:box-shadow .2s ease,transform .2s ease}
+  .kit:hover{box-shadow:var(--shadow-4);transform:translateY(-3px)}
+  .kit .thumb{height:172px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+  .kit .body{padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .kit .body h3{font-size:1.02rem;font-weight:800;letter-spacing:-.01em;margin:0 0 3px}
+  .kit .body p{font-size:.8rem;color:var(--text-secondary);margin:0}
+  .open{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:700;color:var(--color-primary);white-space:nowrap}
+
+  /* Specimen grid */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 24px}
+  .cards.one{grid-template-columns:1fr}
+  .card-cell{min-width:0}
+  .card-cell .label{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:8px}
+  .card-cell .label b{font-size:.85rem;font-weight:700}
+  .card-cell .label span{font-size:.72rem;color:var(--text-secondary)}
+  .frame{border:1px solid var(--border-default);border-radius:12px;overflow:hidden;background:#fff;box-shadow:var(--shadow-1)}
+  .frame iframe{display:block;width:100%;border:0}
+
+  footer{padding:48px 0 64px;color:var(--text-secondary);font-size:.8rem;border-top:1px solid var(--divider);margin-top:48px}
+  .tmpl{display:flex;flex-wrap:wrap;gap:10px}
+  .tag{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:10px;border:1px solid var(--border-default);background:#fff;font-size:.82rem;font-weight:600;box-shadow:var(--shadow-1)}
+  .tag .sw{width:9px;height:9px;border-radius:3px;background:var(--color-primary)}
+  @media(max-width:780px){.kits,.cards{grid-template-columns:1fr}.hero h1{font-size:2.3rem}}
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<header class="hero">
+  <div class="grid"></div>
+  <div class="wrap inner">
+    <div class="brandrow">
+      <span class="logo"><img src="assets/favicon.svg" width="26" height="26" alt=""></span>
+      <span class="brandname">Victory Nexus</span>
+    </div>
+    <h1>Sistema de <span class="g">diseño</span> — fintech de contratos digitales</h1>
+    <p>Tokens, componentes y pantallas reales para firma electrónica, custodia escrow y flujos de confianza. Navega cada kit interactivo y las bases visuales del producto.</p>
+    <div class="meta">
+      <span class="pill"><span class="dot"></span>15 componentes</span>
+      <span class="pill">4 UI kits + flujos</span>
+      <span class="pill">133 tokens</span>
+      <span class="pill">eIDAS · WCAG AA</span>
+    </div>
+  </div>
+</header>
+
+<!-- Nav -->
+<nav class="nav"><div class="wrap">
+  <a href="#kits">UI Kits</a>
+  <a href="#colores">Color</a>
+  <a href="#tipografia">Tipografía</a>
+  <a href="#espaciado">Espaciado</a>
+  <a href="#marca">Marca</a>
+  <a href="#componentes">Componentes</a>
+  <a href="#templates">Templates</a>
+</div></nav>
+
+<!-- UI Kits -->
+<section id="kits"><div class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Producto</div>
+    <h2>UI Kits &amp; flujos interactivos</h2>
+    <p>Recreaciones de alta fidelidad. Haz clic para abrir cada una — funcionan sin conexión.</p>
+  </div>
+  <div class="kits">
+    <a class="kit" href="apps/banca.html" target="_blank" rel="noopener">
+      <div class="thumb" style="background:linear-gradient(135deg,#0A1128,#1E40AF)"><img src="assets/favicon.svg" width="62" height="62" alt=""></div>
+      <div class="body"><div><h3>Banca — App</h3><p>Login · dashboard · contrato &amp; firma · ajustes</p></div><span class="open">Abrir ↗</span></div>
+    </a>
+    <a class="kit" href="apps/landing.html" target="_blank" rel="noopener">
+      <div class="thumb" style="background:linear-gradient(135deg,#0F1B3D,#2563EB)"><span style="font-size:2rem;font-weight:900;color:#fff;letter-spacing:-.03em">Firma. Verifica.</span></div>
+      <div class="body"><div><h3>Landing — Marketing</h3><p>Hero · features · stats · CTA · footer</p></div><span class="open">Abrir ↗</span></div>
+    </a>
+    <a class="kit" href="apps/admin.html" target="_blank" rel="noopener">
+      <div class="thumb" style="background:linear-gradient(135deg,#0A1128,#0F1B3D)"><span style="display:flex;gap:8px;align-items:flex-end">
+        <span style="width:12px;height:36px;border-radius:3px;background:#60A5FA"></span><span style="width:12px;height:60px;border-radius:3px;background:#60A5FA"></span><span style="width:12px;height:48px;border-radius:3px;background:#60A5FA"></span><span style="width:12px;height:74px;border-radius:3px;background:#60A5FA"></span></span></div>
+      <div class="body"><div><h3>Super Admin</h3><p>Ingresos · movimientos · custodia · empresas</p></div><span class="open">Abrir ↗</span></div>
+    </a>
+    <a class="kit" href="apps/movil.html" target="_blank" rel="noopener">
+      <div class="thumb" style="background:linear-gradient(135deg,#1E3A8A,#2563EB)"><span style="width:60px;height:110px;border:3px solid #fff;border-radius:12px;display:block"></span></div>
+      <div class="body"><div><h3>Banca — Móvil</h3><p>App en marco de teléfono · drawer · contrato</p></div><span class="open">Abrir ↗</span></div>
+    </a>
+  </div>
+</div></section>
+
+<!-- Colors -->
+<section id="colores"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow">Foundations</div><h2>Color</h2><p>Azul Victory sobre escala slate. Semánticos WCAG-AA. Acentos por servicio.</p></div>
+  <div class="cards">
+    <div class="card-cell"><div class="label"><b>Primary — Victory Blue</b><span>Brand</span></div><div class="frame"><iframe src="guidelines/color-primary.card.html" height="150" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Neutral — Slate</b><span>50–900</span></div><div class="frame"><iframe src="guidelines/color-neutral.card.html" height="130" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Semánticos</b><span>Success · Warning · Error · Info</span></div><div class="frame"><iframe src="guidelines/color-semantic.card.html" height="170" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Servicios</b><span>Sign&amp;Pay · Sign · RE · QR</span></div><div class="frame"><iframe src="guidelines/color-services.card.html" height="130" loading="lazy"></iframe></div></div>
+  </div>
+</div></section>
+
+<!-- Type -->
+<section id="tipografia"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow">Foundations</div><h2>Tipografía</h2><p>Geist para UI y display; Geist Mono para IDs. Cifras financieras tabulares.</p></div>
+  <div class="cards">
+    <div class="card-cell"><div class="label"><b>Display &amp; headings</b><span>h1–h6</span></div><div class="frame"><iframe src="guidelines/type-headings.card.html" height="300" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Body, label &amp; mono</b><span>Lectura · micro-labels</span></div><div class="frame"><iframe src="guidelines/type-body.card.html" height="220" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Cifras financieras</b><span>Amount · KPI · tabular</span></div><div class="frame"><iframe src="guidelines/type-financial.card.html" height="180" loading="lazy"></iframe></div></div>
+  </div>
+</div></section>
+
+<!-- Spacing -->
+<section id="espaciado"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow">Foundations</div><h2>Espaciado, radios &amp; elevación</h2><p>Rejilla 8px · radio base 8px · sombras tintadas en navy.</p></div>
+  <div class="cards">
+    <div class="card-cell"><div class="label"><b>Escala de espaciado</b><span>8px grid</span></div><div class="frame"><iframe src="guidelines/spacing-scale.card.html" height="180" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Radios</b><span>6 → pill</span></div><div class="frame"><iframe src="guidelines/spacing-radius.card.html" height="160" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Elevación</b><span>shadow 1 → 6</span></div><div class="frame"><iframe src="guidelines/spacing-elevation.card.html" height="180" loading="lazy"></iframe></div></div>
+  </div>
+</div></section>
+
+<!-- Brand -->
+<section id="marca"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow">Foundations</div><h2>Marca</h2><p>Logo, gradiente de marca y el lenguaje de estados de contrato.</p></div>
+  <div class="cards">
+    <div class="card-cell"><div class="label"><b>Logo</b><span>Light &amp; dark</span></div><div class="frame"><iframe src="guidelines/brand-logo.card.html" height="200" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Gradiente &amp; textura</b><span>Hero navy→azul</span></div><div class="frame"><iframe src="guidelines/brand-gradient.card.html" height="220" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Estados de contrato</b><span>Tono → etiqueta</span></div><div class="frame"><iframe src="guidelines/brand-status.card.html" height="180" loading="lazy"></iframe></div></div>
+  </div>
+</div></section>
+
+<!-- Components -->
+<section id="componentes"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow">Librería</div><h2>Componentes</h2><p>15 primitivos reutilizables con estados completos (hover/focus/disabled/error).</p></div>
+  <div class="cards">
+    <div class="card-cell"><div class="label"><b>Buttons</b><span>4 variantes · tamaños · iconos</span></div><div class="frame"><iframe src="components/buttons/buttons.card.html" height="260" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Forms</b><span>Input · Select · Checkbox</span></div><div class="frame"><iframe src="components/forms/forms.card.html" height="300" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Status &amp; Alerts</b><span>Badges · alertas</span></div><div class="frame"><iframe src="components/feedback/feedback.card.html" height="240" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Data display</b><span>KPI · amount · card · chip</span></div><div class="frame"><iframe src="components/data-display/data-display.card.html" height="300" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Tabs</b><span>Barra con indicador</span></div><div class="frame"><iframe src="components/navigation/navigation.card.html" height="180" loading="lazy"></iframe></div></div>
+    <div class="card-cell"><div class="label"><b>Overlay</b><span>Dialog · Toast · Tooltip</span></div><div class="frame"><iframe src="components/overlay/overlay.card.html" height="340" loading="lazy"></iframe></div></div>
+  </div>
+</div></section>
+
+<!-- Templates -->
+<section id="templates"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow">Puntos de partida</div><h2>Templates</h2><p>Plantillas reutilizables que componen los primitivos del sistema. (Requieren el entorno del editor para previsualizarse.)</p></div>
+  <div class="tmpl">
+    <span class="tag"><span class="sw"></span>Banca — Dashboard</span>
+    <span class="tag"><span class="sw" style="background:var(--service-re)"></span>Banca — Móvil</span>
+    <span class="tag"><span class="sw" style="background:var(--service-qr)"></span>Landing — Hero &amp; Features</span>
+    <span class="tag"><span class="sw" style="background:var(--color-info)"></span>Super Admin — Overview</span>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  © 2026 Victory Nexus · Sistema de diseño · Geist · Lucide · Tono profesional fiable enterprise. Cada pantalla compone los componentes del sistema; las cifras son representativas.
+</div></footer>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+/* ============================================================================
+   Victory Nexus — Color Tokens
+   Single source of truth, mirrored from victory-theme.ts.
+   Principle: WCAG AA on all text/background combos. Navy-slate, not generic.
+   ============================================================================ */
+
+:root {
+  /* ── Primary (Victory Blue) ──────────────────────────────────────────── */
+  --color-primary:        #2563EB;
+  --color-primary-light:  #DBEAFE;
+  --color-primary-dark:   #1E40AF;
+  --color-on-primary:     #FFFFFF;
+
+  /* ── Secondary (Navy) ────────────────────────────────────────────────── */
+  --color-navy:           #0F172A;
+  --color-navy-light:     #334155;
+  --color-navy-dark:      #020617;
+
+  /* Hero / brand gradient stops (dark navy → blue) */
+  --gradient-brand-1:     #0A1128;
+  --gradient-brand-2:     #0F1B3D;
+  --gradient-brand-3:     #1E3A8A;
+  --gradient-brand:       linear-gradient(160deg, #0A1128 0%, #0F1B3D 25%, #1E3A8A 55%, #2563EB 100%); /* @kind color */
+  --gradient-hero:        linear-gradient(135deg, #0A1128 0%, #0F1B3D 50%, #1E40AF 100%); /* @kind color */
+
+  /* ── Semantic: Success ───────────────────────────────────────────────── */
+  --color-success:        #059669;
+  --color-success-light:  #D1FAE5;
+  --color-success-dark:   #047857;
+
+  /* ── Semantic: Warning (WCAG-AA safe, 4.55:1) ────────────────────────── */
+  --color-warning:        #D97706;
+  --color-warning-light:  #FEF3C7;
+  --color-warning-dark:   #92400E;
+
+  /* ── Semantic: Error ─────────────────────────────────────────────────── */
+  --color-error:          #DC2626;
+  --color-error-light:    #FEF2F2;
+  --color-error-dark:     #991B1B;
+
+  /* ── Semantic: Info ──────────────────────────────────────────────────── */
+  --color-info:           #0284C7;
+  --color-info-light:     #E0F2FE;
+  --color-info-dark:      #075985;
+
+  /* ── Neutral (Slate scale) ───────────────────────────────────────────── */
+  --neutral-50:   #F8FAFC;
+  --neutral-100:  #F1F5F9;
+  --neutral-200:  #E2E8F0;
+  --neutral-300:  #CBD5E1;
+  --neutral-400:  #94A3B8;
+  --neutral-500:  #64748B;
+  --neutral-600:  #475569;
+  --neutral-700:  #334155;
+  --neutral-800:  #1E293B;
+  --neutral-900:  #0F172A;
+
+  /* ── Service accent colors (product lines) ───────────────────────────── */
+  --service-signpay: #2563EB;  /* Sign&Pay  */
+  --service-sign:    #0891B2;  /* Sign      */
+  --service-re:      #059669;  /* Inmobiliaria */
+  --service-qr:      #7C3AED;  /* QR Nexus  */
+
+  /* ── Semantic surface/text aliases ───────────────────────────────────── */
+  --surface-page:        var(--neutral-50);
+  --surface-card:        #FFFFFF;
+  --surface-sunken:      var(--neutral-50);
+  --surface-inverse:     var(--color-navy);
+
+  --text-primary:        var(--neutral-900);  /* body headings */
+  --text-secondary:      var(--neutral-600);  /* 7.08:1 on white */
+  --text-disabled:       var(--neutral-400);
+  --text-on-dark:        #FFFFFF;
+  --text-link:           var(--color-primary);
+
+  --border-default:      var(--neutral-200);
+  --border-strong:       var(--neutral-300);
+  --divider:             var(--neutral-200);
+
+  /* Live / status accent used on dark surfaces */
+  --accent-live:         #10B981;
+}

@@ -1,0 +1,50 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Data Display" subtitle="KPI cards, amounts, surface cards, chips & avatars" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>body{margin:0;padding:24px;background:var(--surface-page);font-family:var(--font-sans)}.kpis{display:flex;gap:14px;margin-bottom:18px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+const { KpiCard, Amount, Card, Chip, Avatar } = window.VictoryNexusDesignSystem_51806e;
+const File = () => <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6"/></svg>;
+const Check = () => <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-5"/></svg>;
+const Users = () => <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/></svg>;
+function Demo(){
+  return (
+    <div>
+      <div className="kpis">
+        <KpiCard label="Contratos Totales" value={12847} icon={<File/>} trend={12} />
+        <KpiCard label="Completados" value={9234} icon={<Check/>} color="var(--color-success)" />
+      </div>
+      <Card style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:14}}>
+        <div style={{display:'flex',alignItems:'center',gap:12}}>
+          <Avatar name="Laura Hernández" />
+          <div>
+            <div style={{fontWeight:700,fontSize:'0.875rem'}}>Contrato VC-2048</div>
+            <div style={{fontSize:'0.75rem',color:'var(--text-secondary)',fontFamily:'var(--font-mono)'}}>#a8f3-0192</div>
+          </div>
+        </div>
+        <Amount value={250000} size="lg" />
+      </Card>
+      <div className="row">
+        <Chip label="Sign&Pay" color="var(--service-signpay)" icon={<Users/>} />
+        <Chip label="Sign" color="var(--service-sign)" />
+        <Chip label="Inmobiliaria" color="var(--service-re)" />
+        <Chip label="QR Nexus" color="var(--service-qr)" />
+        <Chip label="Filtro" variant="outline" />
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script>
+</body>
+</html>

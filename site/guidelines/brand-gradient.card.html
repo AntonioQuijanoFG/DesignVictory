@@ -1,0 +1,25 @@
+<!-- @dsCard group="Brand" viewport="700x220" name="Brand gradient & texture" subtitle="Navy→blue hero gradient with dot-grid and radial glow" -->
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+body{margin:0;padding:0;font-family:var(--font-sans)}
+.hero{position:relative;height:220px;overflow:hidden;background:var(--gradient-brand);display:flex;align-items:center;padding:0 36px}
+.grid{position:absolute;inset:0;background-image:radial-gradient(circle, rgba(255,255,255,.07) 1px, transparent 1.5px);background-size:28px 28px}
+.glow{position:absolute;top:-50%;right:-10%;width:55%;height:200%;background:radial-gradient(ellipse, rgba(37,99,235,.18) 0%, transparent 65%)}
+.c{position:relative;z-index:1;color:#fff}
+.eyebrow{font-size:.6rem;font-weight:700;letter-spacing:.12em;opacity:.55;text-transform:uppercase}
+.h{font-size:1.7rem;font-weight:800;letter-spacing:-.03em;margin:8px 0 0;white-space:nowrap}
+.grad{background:linear-gradient(90deg,#60A5FA,#A78BFA,#34D399);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.live{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-size:.65rem;font-weight:700;letter-spacing:.06em;opacity:.7}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent-live);box-shadow:0 0 8px var(--accent-live)}
+</style></head>
+<body>
+<div class="hero">
+  <div class="grid"></div><div class="glow"></div>
+  <div class="c">
+    <div class="eyebrow">Infraestructura de Confianza Digital</div>
+    <h2 class="h">Firma. <span class="grad">Verifica.</span> Confía.</h2>
+    <span class="live"><span class="dot"></span>SISTEMA CUALIFICADO ACTIVO</span>
+  </div>
+</div>
+</body></html>
